@@ -1,0 +1,35 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  * {
+    border-color: theme(colors.slate.200);
+  }
+  
+  body {
+    @apply bg-slate-950 text-white;
+  }
+}
+
+@layer components {
+  .glass-effect {
+    @apply backdrop-blur-md bg-white/5 border border-white/10;
+  }
+  
+  .card-hover {
+    @apply transition-all duration-300 hover:scale-105 hover:shadow-lg;
+  }
+  
+  .gradient-bg {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  }
+  
+  .network-node {
+    @apply absolute w-2 h-2 bg-blue-400 rounded-full animate-pulse;
+  }
+  
+  .network-connection {
+    @apply absolute border-t border-blue-300/30;
+  }
+}
